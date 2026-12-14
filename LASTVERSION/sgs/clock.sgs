@@ -1,0 +1,34 @@
+app("CLOCK");
+
+color(7, 5);
+U32 CLCK_HOUR;
+U32 CLCK_MIN;
+U32 CLCK_SEC;
+U32 CLCK_LAST;
+chr CLCK_KEY;
+
+PUTS CLCK_LAST, 99;
+PUTS CLCK_KEY, 0;
+
+until (CLCK_KEY == "\27") {
+	PUTS CLCK_SEC, clock_sec();
+	if (CLCK_SEC != CLCK_LAST) {
+		PUTS CLCK_LAST, CLCK_SEC;
+		PUTS CLCK_HOUR, clock_hour();
+		PUTS CLCK_MIN, clock_min();
+		at(36, 29);
+		if (CLCK_HOUR < 10) {
+			msgv("0");
+		}
+		msgv(CLCK_HOUR, ":");
+		if (CLCK_MIN < 10) {
+			msgv("0");
+		}
+		msgv(CLCK_MIN, ":");
+		if (CLCK_SEC < 10) {
+			msgv("0");
+		}
+		msgv(CLCK_SEC);
+	}
+	PUTS CLCK_KEY, key_get();
+}

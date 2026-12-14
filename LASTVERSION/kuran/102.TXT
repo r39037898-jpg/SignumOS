@@ -1,0 +1,10 @@
+[102. SURE - At-Takaathur]
+
+1. Coklukla ovunmek, sizi kabirlere varincaya kadar oyaladi.
+2. Coklukla ovunmek, sizi kabirlere varincaya kadar oyaladi.
+3. Hayir! Yakinda bileceksiniz.
+4. Yine hayir! Yakinda bileceksiniz (hatanizi).
+5. Hayir! Eger kesin bilgi ile bilseniz, elbette cehennemi gorursunuz.
+6. Hayir! Eger kesin bilgi ile bilseniz, elbette cehennemi gorursunuz.
+7. Sonra, yemin olsun ki, cehennemi yakin gozuyle goreceksiniz.
+8. Sonra, yemin olsun ki, o gun (size verilen) her nimetten sorulacaksiniz

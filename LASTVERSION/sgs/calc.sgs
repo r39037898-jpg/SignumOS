@@ -1,0 +1,88 @@
+app("CALC");
+
+I16 CALC_N1;
+I16 CALC_N2;
+chr CALC_OP[2];
+I32 CALC_OUT;
+U8 CALC_KEY;
+
+PUTS CALC_KEY, 0;
+PUTS CALC_N1, readv("First Num: ");
+PUTS CALC_N2, readv("Second Num: ");
+PUTS CALC_OP, readv("Operator(+-*/): ");
+PUTS CALC_OP[vlen(CALC_OP)], "\00";
+
+if (vcmp(CALC_OP, "+") == 0) {
+	PUTS CALC_OUT, (CALC_N1 + CALC_N2);
+	msgv(#i, CALC_OUT);
+	msgv("\n");
+	msgv("ESC for exit\n");
+	until (CALC_KEY == "\27") {
+		PUTS CALC_KEY, key_wait();
+	}
+}
+elsif (vcmp(CALC_OP, "-") == 0) {
+	PUTS CALC_OUT, (CALC_N1 - CALC_N2);
+	msgv(#i, CALC_OUT);
+	msgv("\n");
+	msgv("ESC for exit\n");
+	until (CALC_KEY == "\27") {
+		PUTS CALC_KEY, key_wait();
+	}
+}
+elsif (vcmp(CALC_OP, "*") == 0) {
+	PUTS CALC_OUT, (CALC_N1 * CALC_N2);
+	msgv(#i, CALC_OUT);
+	msgv("\n");
+	msgv("ESC for exit\n");
+	until (CALC_KEY == "\27") {
+		PUTS CALC_KEY, key_wait();
+	}
+}
+elsif (vcmp(CALC_OP, "/") == 0) {
+	PUTS CALC_OUT, (CALC_N1 / CALC_N2);
+        msgv(#i, CALC_OUT);
+        msgv("\n");
+        msgv("ESC for exit\n");
+        until (CALC_KEY == "\27") {
+        	PUTS CALC_KEY, key_wait();
+	}
+}
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+	 
+
